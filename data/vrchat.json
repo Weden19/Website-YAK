@@ -83,6 +83,13 @@
     "https://api.vrchat.cloud/api/1/file/file_b7bd5641-c130-45ea-979c-97a33c05d576/1/file",
     "https://api.vrchat.cloud/api/1/file/file_833995f8-1572-43c9-97e5-16a99f88b5be/1/file"
   ],
-  "live": [],
-  "updated": "2026-12-22T21:18:28.050Z"
+  "live": [
+    {
+      "worldId": "wrld_59934756-1bd0-4c43-bdcf-2eb3161a17f8",
+      "worldName": "Аэродром ＂Каменный＂",
+      "users": 9,
+      "url": "https://vrchat.com/home/launch?worldId=wrld_59934756-1bd0-4c43-bdcf-2eb3161a17f8&instanceId=89883~group(grp_629eb128-47c7-40c5-848b-c0b8cb8e8a7a)~groupAccessType(public)~region(eu)"
+    }
+  ],
+  "updated": "2026-12-23T17:07:00.142Z"
 }
