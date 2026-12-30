@@ -73,9 +73,9 @@
     <text x="450" y="226" fill="#8a8a96" font-size="12">above all other insignia</text>
     <text x="450" y="300"><tspan fill="#38bdf8" font-weight="700">2</tspan>  Aerospace Forces or Navy flag</text>
     <text x="450" y="326" fill="#8a8a96" font-size="12">below the Academy patch</text>
-    <text x="450" y="400"><tspan fill="#38bdf8" font-weight="700">3</tspan>  Russian flag</text>
-    <text x="450" y="424" fill="#8a8a96" font-size="12">or your country of origin,</text>
-    <text x="450" y="442" fill="#8a8a96" font-size="12">or a historical state</text>
+    <text x="450" y="400"><tspan fill="#38bdf8" font-weight="700">3</tspan>  State flag</text>
+    <text x="450" y="424" fill="#8a8a96" font-size="12">of your birth, residence or citizenship</text>
+    <text x="450" y="442" fill="#8a8a96" font-size="12">or a toggleable historical-state flag</text>
   </g>
   <text x="450" y="512" text-anchor="middle" fill="#4a4a56" font-family="Inter, system-ui, sans-serif" font-size="12">Patch templates are in Order No. 102-r</text>
 </svg>

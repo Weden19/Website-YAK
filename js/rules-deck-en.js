@@ -166,18 +166,34 @@ window.RULES_SLIDES_EN = [
           },
           {
             "type": "allowed",
-            "label": "Left shoulder",
+            "label": "Primary patch",
             "items": [
-              "Russian flag",
-              "Or the flag of your country of origin",
-              "Or the flag of a historical state"
+              "The flag of your country of birth, residence or citizenship",
+              "If you have dual citizenship or your country of residence differs from your country of citizenship, you may display both flags",
+              "Two flags must be separated diagonally from the top left corner to the bottom right corner"
+            ]
+          },
+          {
+            "type": "allowed",
+            "label": "Toggleable patch",
+            "items": [
+              "You may set the flag of a state that no longer exists",
+              "The toggle is off by default"
+            ]
+          },
+          {
+            "type": "forbidden",
+            "label": "Prohibited",
+            "items": [
+              "LGBTQ+ flags and fandom flags",
+              "SS battalion symbols, swastikas, logos of the 3rd Assault Brigade, the Kalinoŭski Regiment, the RDK and other Nazi organizations"
             ]
           }
         ]
       },
       {
         "type": "text",
-        "text": "Flags and symbols that may cause political conflicts are not allowed: Ukraine, DPR, LPR, Kosovo, the Turkish Republic of Northern Cyprus, LGBT flags and other political symbols."
+        "text": "The primary patch must display a national flag. Prohibited symbols may not appear on any patch."
       },
       {
         "type": "link",
@@ -197,7 +213,7 @@ window.RULES_SLIDES_EN = [
       {
         "type": "image",
         "src": "/assets/rules/sleeve-scheme-en.svg",
-        "alt": "Right sleeve: the Academy patch on top, the Aerospace Forces or Navy flag below it. Left sleeve: the flag of Russia, of your country of origin or of a historical state.",
+        "alt": "Right sleeve: the Academy patch on top, the Aerospace Forces or Navy flag below it. The primary patch shows the flag of your country of birth, residence or citizenship; a toggleable historical-state flag is also allowed.",
         "wide": true
       }
     ]

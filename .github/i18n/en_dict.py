@@ -215,7 +215,8 @@ EN = {
     'Частые вопросы': 'Frequently asked questions',
     'Не нашли ответ — спросите в': 'Didn’t find an answer? Ask on',
     'Можно ли участвовать без VR?': 'Can I take part without VR?',
-    'Да. Все инструкторы умеют обучать игроков с десктопа.': 'Yes. All instructors can teach desktop players.',
+    'Да, можно играть с десктопа. С Android-устройства в режиме standalone играть не получится.':
+        'Yes, you can play on desktop. Playing on an Android device in standalone mode is not supported.',
     'Нужно ли что-то уметь заранее?': 'Do I need any prior skills?',
     'Нет. Научат с нуля — ничего уметь и знать заранее не нужно.': 'No. We’ll teach you from scratch — you don’t need to know or be able to do anything in advance.',
     'Есть ли возрастные ограничения?': 'Is there an age limit?',
@@ -332,18 +333,27 @@ EN_DECK = {
     'Правое плечо': 'Right shoulder',
     'Шеврон Академии': 'Academy patch',
     'Флаг ВКС или ВМФ': 'Aerospace Forces or Navy flag',
-    'Левое плечо': 'Left shoulder',
-    'Флаг РФ': 'Russian flag',
-    'Либо флаг страны происхождения': 'Or the flag of your country of origin',
-    'Либо флаг исторического государства': 'Or the flag of a historical state',
-    'Не допускаются флаги и символика, способные вызвать политические конфликты: Украина, ДНР, ЛНР, Косово, Турецкая Республика Северного Кипра, ЛГБТ-флаги и иная политическая символика.':
-        'Flags and symbols that may cause political conflicts are not allowed: Ukraine, DPR, LPR, Kosovo, the Turkish Republic of Northern Cyprus, LGBT flags and other political symbols.',
+    'Основной шеврон': 'Primary patch',
+    'Флаг государства рождения, проживания или гражданства': 'The flag of your country of birth, residence or citizenship',
+    'При двойном гражданстве или если страна проживания отличается от страны гражданства можно разместить оба флага':
+        'If you have dual citizenship or your country of residence differs from your country of citizenship, you may display both flags',
+    'Два флага разделяются диагональю от левого верхнего угла к правому нижнему':
+        'Two flags must be separated diagonally from the top left corner to the bottom right corner',
+    'Переключаемый шеврон': 'Toggleable patch',
+    'Можно установить флаг государства, которого больше не существует': 'You may set the flag of a state that no longer exists',
+    'Переключатель выключен по умолчанию': 'The toggle is off by default',
+    'Запрещено': 'Prohibited',
+    'Флаги ЛГБТК+ и флаги фэндомов': 'LGBTQ+ flags and fandom flags',
+    'Символика батальонов СС, свастики, логотипы 3-й ОШБ, полка «Кастуся Калиновского», РДК и других нацистских объединений':
+        'SS battalion symbols, swastikas, logos of the 3rd Assault Brigade, the Kastuś Kalinoŭski Regiment, the RDK and other Nazi organizations',
+    'На основном шевроне должен быть флаг государства. Запрещённую символику нельзя изображать ни на одном шевроне.':
+        'The primary patch must display a national flag. Prohibited symbols may not appear on any patch.',
     'Открыть Приказ №102-р – шаблоны шевронов': 'Open Order No. 102-r – patch templates (in Russian)',
     'Общая схема размещения знаков': 'Insignia placement',
     'Общий принцип, принятый в ВС РФ (Приказ МО РФ №300): рукав делится на общее и частное. Схема Академии следует той же логике.':
         'The general principle used in the Russian Armed Forces (Order No. 300 of the Ministry of Defence): one sleeve shows general affiliation, the other a specific one. The Academy’s scheme follows the same logic.',
-    'Правый рукав: сверху шеврон Академии, под ним флаг ВКС или ВМФ. Левый рукав: флаг РФ, страны происхождения или исторического государства.':
-        'Right sleeve: the Academy patch on top, the Aerospace Forces or Navy flag below it. Left sleeve: the flag of Russia, of your country of origin or of a historical state.',
+    'Правый рукав: сверху шеврон Академии, под ним флаг ВКС или ВМФ. На основном шевроне — флаг государства рождения, проживания или гражданства; допускается переключаемый флаг исторического государства.':
+        'Right sleeve: the Academy patch on top, the Aerospace Forces or Navy flag below it. The primary patch shows the flag of your country of birth, residence or citizenship; a toggleable historical-state flag is also allowed.',
     'Аксессуары': 'Accessories',
     'Очки': 'Glasses',
     'Планшеты': 'Tablets',
@@ -399,8 +409,8 @@ EN_SVG = {
     'выше остальных знаков': 'above all other insignia',
     'Флаг ВКС или ВМФ': 'Aerospace Forces or Navy flag',
     'под шевроном Академии': 'below the Academy patch',
-    'Флаг РФ': 'Russian flag',
-    'или страны происхождения,': 'or your country of origin,',
-    'или исторического государства': 'or a historical state',
+    'Флаг государства': 'State flag',
+    'рождения, проживания или гражданства': 'of your birth, residence or citizenship',
+    'или переключаемый исторический флаг': 'or a toggleable historical-state flag',
     'Шаблоны самих шевронов — в Приказе №102-р': 'Patch templates are in Order No. 102-r',
 }

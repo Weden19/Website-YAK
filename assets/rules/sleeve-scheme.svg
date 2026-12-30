@@ -73,9 +73,9 @@
     <text x="450" y="226" fill="#8a8a96" font-size="12">выше остальных знаков</text>
     <text x="450" y="300"><tspan fill="#38bdf8" font-weight="700">2</tspan>  Флаг ВКС или ВМФ</text>
     <text x="450" y="326" fill="#8a8a96" font-size="12">под шевроном Академии</text>
-    <text x="450" y="400"><tspan fill="#38bdf8" font-weight="700">3</tspan>  Флаг РФ</text>
-    <text x="450" y="424" fill="#8a8a96" font-size="12">или страны происхождения,</text>
-    <text x="450" y="442" fill="#8a8a96" font-size="12">или исторического государства</text>
+    <text x="450" y="400"><tspan fill="#38bdf8" font-weight="700">3</tspan>  Флаг государства</text>
+    <text x="450" y="424" fill="#8a8a96" font-size="12">рождения, проживания или гражданства</text>
+    <text x="450" y="442" fill="#8a8a96" font-size="12">или переключаемый исторический флаг</text>
   </g>
   <text x="450" y="512" text-anchor="middle" fill="#4a4a56" font-family="Inter, system-ui, sans-serif" font-size="12">Шаблоны самих шевронов — в Приказе №102-р</text>
 </svg>
